@@ -48,3 +48,17 @@
 
 # \- \[ ] Write research paper
 
+**## Graphs**
+
+
+
+**### HOMO-LUMO Gap Comparison**
+
+**!\[Gap](results/homo\_lumo\_gap.png)**
+
+
+
+**### Energy Level Diagram**
+
+**!\[Energy](results/energy\_levels.png)**
+
